@@ -1,0 +1,6 @@
+{
+  "name": "Calculator",
+  "description": "Clean, minimalist Apple-style Scientific Calculator, Unit Converter, and Financial & Fitness Tools inspired by Calculator.net.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

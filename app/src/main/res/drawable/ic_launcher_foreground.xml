@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Calculator Base Frame -->
+    <path
+        android:fillColor="#2C2C2E"
+        android:pathData="M34,22 L74,22 A12,12 0 0 1 86,34 L86,74 A12,12 0 0 1 74,86 L34,86 A12,12 0 0 1 22,74 L22,34 A12,12 0 0 1 34,22 Z" />
+    <!-- Display Screen -->
+    <path
+        android:fillColor="#000000"
+        android:pathData="M28,28 L80,28 A4,4 0 0 1 84,32 L84,42 A2,2 0 0 1 82,44 L26,44 A2,2 0 0 1 24,42 L24,32 A4,4 0 0 1 28,28 Z" />
+    <!-- Row 1 Buttons -->
+    <path android:fillColor="#A5A5A5" android:pathData="M32,52 m-4,0 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0" />
+    <path android:fillColor="#A5A5A5" android:pathData="M46,52 m-4,0 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0" />
+    <path android:fillColor="#A5A5A5" android:pathData="M60,52 m-4,0 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0" />
+    <path android:fillColor="#FF9F0A" android:pathData="M74,52 m-4,0 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0" />
+    <!-- Row 2 Buttons -->
+    <path android:fillColor="#3A3A3C" android:pathData="M32,62 m-4,0 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0" />
+    <path android:fillColor="#3A3A3C" android:pathData="M46,62 m-4,0 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0" />
+    <path android:fillColor="#3A3A3C" android:pathData="M60,62 m-4,0 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0" />
+    <path android:fillColor="#FF9F0A" android:pathData="M74,62 m-4,0 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0" />
+    <!-- Row 3 Buttons -->
+    <path android:fillColor="#3A3A3C" android:pathData="M32,72 m-4,0 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0" />
+    <path android:fillColor="#3A3A3C" android:pathData="M46,72 m-4,0 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0" />
+    <path android:fillColor="#3A3A3C" android:pathData="M60,72 m-4,0 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0" />
+    <path android:fillColor="#FF9F0A" android:pathData="M74,72 m-4,0 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0" />
+</vector>
